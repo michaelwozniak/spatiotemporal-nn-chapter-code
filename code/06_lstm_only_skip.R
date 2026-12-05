@@ -56,6 +56,7 @@ fitted_lstm <- load_or_train(
   model_filename = "lstm_only_final.pt",
   lr             = tp$lr,
   accelerator    = tp$accelerator,
+  # Figure 13.5 in the book chapter: per-cell LSTM (skip) training curve
   fig_path       = here::here("output", "figures", "training_loss_lstm.png"),
   fig_title      = "Per-cell LSTM — training loss"
 )

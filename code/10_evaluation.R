@@ -168,6 +168,7 @@ p_rmse_ts <- ggplot2::ggplot(
        x = NULL) +
   ggplot2::theme_minimal()
 
+# Figure 13.10 in the book chapter: daily RMSE over the test period
 ggplot2::ggsave(file.path(out_fig, "test_rmse_timeseries.png"), p_rmse_ts,
        width = 10, height = 5)
 
@@ -230,6 +231,7 @@ p_err    <- map_layer(grid_to_df(errors[example_idx, , ], "v"), "v",
 
 p_example <- cowplot::plot_grid(p_actual, p_pred, p_err, ncol = 3)
 
+# Figure 13.11 in the book chapter: actual, predicted and residual maps on the worst-RMSE day
 ggplot2::ggsave(file.path(out_fig, "test_example_prediction.png"), p_example,
        width = 15, height = 6, dpi = 150)
 
@@ -335,6 +337,7 @@ p_lisa <- ggplot2::ggplot() +
        fill = "Cluster", x = NULL, y = NULL) +
   ggplot2::theme_minimal()
 
+# Figure 13.13 in the book chapter: LISA cluster map of forecast errors
 ggplot2::ggsave(file.path(out_fig, "lisa_error_clusters.png"), p_lisa,
        width = 8, height = 6, dpi = 150)
 
@@ -394,6 +397,7 @@ if (!is.null(arch_models[["ConvLSTM (skip)"]])) {
     ggplot2::labs(title = "Per-city test MAE — ConvLSTM (skip)",
          x = expression(MAE~"["*mu*g/m^3*"]"), y = NULL) +
     ggplot2::theme_minimal()
+  # Figure 13.12 in the book chapter: per-city test MAE
   ggplot2::ggsave(file.path(out_fig, "arch_comparison_mae_cities.png"), p_city,
          width = 8, height = 6, dpi = 150)
 }

@@ -109,6 +109,7 @@ fitted_cl <- load_or_train(
   model_filename = "convlstm_final.pt",
   lr             = tp$lr,
   accelerator    = tp$accelerator,
+  # Figure 13.9 in the book chapter: ConvLSTM (skip) training curve
   fig_path       = here::here("output", "figures", "training_loss_convlstm.png"),
   fig_title      = "ConvLSTM — training loss"
 )

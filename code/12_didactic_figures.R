@@ -161,6 +161,7 @@ ggsave_quiet <- function(...) {
   )
 }
 
+# Figure 13.4 in the book chapter: the LSTM cell
 ggsave_quiet(file.path(fig_dir, "lstm_cell_diagram.png"),
        p_lstm_full, width = 11, height = 6.4, dpi = 200, bg = "white")
 
@@ -265,6 +266,7 @@ p_conv <- (conv_panel(1) / conv_panel(2) / conv_panel(3)) +
     )
   )
 
+# Figure 13.7 in the book chapter: a 3 x 3 convolution moving across a grid
 ggsave_quiet(file.path(fig_dir, "conv2d_in_action.png"),
        p_conv, width = 11, height = 9.2, dpi = 200, bg = "white")
 
@@ -305,6 +307,7 @@ p_rf <- rf_panel(1, 3) + rf_panel(2, 7) + rf_panel(3, 15) +
     )
   )
 
+# Figure 13.6 in the book chapter: growth of the receptive field
 ggsave_quiet(file.path(fig_dir, "receptive_field_growth.png"),
        p_rf, width = 10, height = 4.4, dpi = 200, bg = "white")
 
