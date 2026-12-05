@@ -163,6 +163,7 @@ p_map <- ggplot2::ggplot(day1_df, ggplot2::aes(x = lon, y = lat, fill = pm25)) +
   ggplot2::labs(title = paste("PM2.5 —", daily_dates[1])) +
   ggplot2::theme_minimal()
 
+# Figure 13.1 in the book chapter: day-1 PM2.5 map
 ggplot2::ggsave(file.path(out_fig, "eda_map_day1.png"), p_map, width = 8, height = 6)
 
 cities <- data.frame(
@@ -197,6 +198,7 @@ p_ts <- ggplot2::ggplot(ts_cities, ggplot2::aes(x = time, y = pm25, color = name
   ) +
   ggplot2::theme_minimal()
 
+# Figure 13.2 in the book chapter: per-city daily PM2.5 time series
 ggplot2::ggsave(file.path(out_fig, "eda_timeseries_cities.png"), p_ts, width = 10, height = 5, bg = "white")
 
 p_hist <- ggplot2::ggplot(ts_cities, ggplot2::aes(x = pm25, fill = name)) +
@@ -207,6 +209,7 @@ p_hist <- ggplot2::ggplot(ts_cities, ggplot2::aes(x = pm25, fill = name)) +
   ) +
   ggplot2::theme_minimal()
 
+# Figure 13.3 in the book chapter: PM2.5 distribution by city
 ggplot2::ggsave(file.path(out_fig, "eda_histogram.png"), p_hist, width = 8, height = 5)
 
 message("Exploratory plots saved to output/figures/")

@@ -109,6 +109,7 @@ fitted_model <- load_or_train(
   model_filename = "cnn_lstm_final.pt",
   lr             = tp$lr,
   accelerator    = tp$accelerator,
+  # Figure 13.8 in the book chapter: CNN-LSTM (skip) training curve
   fig_path       = here::here("output", "figures", "training_loss_cnnlstm.png"),
   fig_title      = "CNN-LSTM Training Loss (MSE on log1p-scaled targets)"
 )
